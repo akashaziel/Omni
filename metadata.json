@@ -1,0 +1,7 @@
+{
+  "name": "OmniScan Pro",
+  "description": "A high-performance bulk text extraction and OCR tool powered by Gemini 3 Flash. Effortlessly scan PDFs, images, and documents with instant results.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
